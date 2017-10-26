@@ -52,3 +52,11 @@ An added benefit is that having both code bases so similar results in common bug
 >**Question**: What are your coming plans for ongoing SwiftKotlin development?
 
 Regarding the plans for SwiftKotlin, it makes no sense to mark a day as an official release because the work is infinite and resulting code requires manual editing anyway, so I am working on it more in an agile way where I improve it step by step. I am using the tool daily, and I am myself deciding what to build next. The tool is not yet mature, but it is getting better every month, so less and less manual editing is required and better Kotlin code produced. If you have a feature you would like to be implemented first, just open a Github issue with the details and some example code so I can evaluate the impact, or if you feel brave enough, download the project and implement it yourself, PRs are always welcome.
+
+
+
+***
+
+>**Question**: My overall motivation is to provide an escape hatch for my companies use of the RemObjects swift compiler, which is free but entirely closed source, and full of bugs which is very frustrating
+
+I think they are both different approaches to the problem of code sharing. With SwiftKotlin you will always have to keep 2 code bases, and many parts of the code will defer per platform. Besides, some features of Swift can not be implemented in Kotlin (like the extensions conforming protocols) and system libraries will always be different enough to have to change the code slightly after conversion in most cases. So, overall, the tool will be of great help but not a fully replacement to something like Rem. On the other hand, you have benefits of it as well, especially not depending on a 3rd party (dependency on SwiftKotlin does not count as the transformed code will always work even if this project disappears) and keeping both platforms fully native and with the official tools and practices encouraged by Apple/Google. It is all a trade off that depends on the company and team ideals.
